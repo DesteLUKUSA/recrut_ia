@@ -1,0 +1,10 @@
+Test Google Drive Folder Link - Step 2
+URL entered: https://drive.google.com/drive/folders/1hIwdSzRrGiTJS5sO9FUej_qsyfZNBVlN?usp=sharing
+
+UI shows:
+- "Google Drive détecté" message with blue info box
+- "Le fichier sera téléchargé automatiquement depuis Google Drive"
+- Button "Télécharger et extraire depuis le lien" is ready
+
+The frontend correctly detects the Google Drive link.
+Now clicking the button to test the backend processing.

@@ -1,0 +1,6 @@
+Screenshot observations:
+- Le menu "Paramètres" est bien visible dans la sidebar avec l'icône Settings
+- Le tableau de bord fonctionne correctement avec 24 dossiers
+- Le logo RACOJ est affiché dans la sidebar et le header
+- 0 erreurs TypeScript
+- Le serveur fonctionne sans problème

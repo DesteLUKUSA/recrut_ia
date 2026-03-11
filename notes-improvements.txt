@@ -1,0 +1,9 @@
+Screenshot observations after improvements:
+- Dashboard shows 69 total dossiers, 43 valid, 38 prioritaires, 5 shortlist, 0 reserve, 26 rejetés
+- Score moyen: 87, Taux validation: 62%
+- Sidebar now includes "Historique" menu item between "Extraction IA" and "Doublons"
+- All menu items visible: Tableau de bord, Candidats, Importer, Extraction IA, Historique, Doublons, Exports
+- User logged in as Pascal Manengu
+- Charts showing répartition par statut (donut) and candidats par zone de santé (bar)
+- Server running without TypeScript errors
+- Need to verify: Candidates page with delete buttons, Historique page

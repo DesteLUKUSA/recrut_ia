@@ -1,0 +1,5 @@
+UI Rendering Notes:
+- CandidatesPage: The "Éval." column is visible in the table header (columns: #, Nom complet, Sexe, Zone de santé, Téléphone, Score, Statut, Excl., Éval., Actions)
+- All existing candidates show "—" in the Éval. column because they were imported via Excel (no AI extraction with three-layer evaluation)
+- The column will show "CV seul" or "Éval. complète" badges for candidates processed through the AI extraction pipeline
+- Need to verify the CandidateDetailPage with a candidate that has aiExtractedData with threeLayerEvaluation

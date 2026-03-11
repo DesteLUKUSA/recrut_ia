@@ -1,0 +1,22 @@
+Google Drive Folder Test Results - COMPLETED
+=============================================
+
+URL: https://drive.google.com/drive/folders/1hIwdSzRrGiTJS5sO9FUej_qsyfZNBVlN?usp=sharing
+
+Results:
+- 50 files detected in the folder
+- 42 candidates processed successfully
+- 8 errors (all DOCX files that couldn't be extracted via Google Drive download)
+- 187 total candidates in the system (including previous imports)
+
+Candidate list shows:
+- Scores ranging from 100/100 to lower scores
+- Multiple statuses: Prioritaire, Rejet, etc.
+- Exclusion status: OK / KO
+- Evaluation mode: Éval. complète for all
+- Zones de santé detected: Tshilenge, Muya, Nzaba, Mukumbi, Diulu, Kabeya Kamuanga, Mpokolo, Kasansa, Cilundu, Bipemba, Bibanga, Kansele
+
+Issues to address:
+1. DOCX files from Google Drive are downloaded as HTML (Google Docs viewer) - need to handle this
+2. Some candidates have 100/100 score which seems high - need to verify scoring accuracy
+3. Some duplicates detected (KAMBOWA MPIANA Serge appears twice, KANKOLONGU MUNYINGA Leonard appears twice)

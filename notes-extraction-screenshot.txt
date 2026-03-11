@@ -1,0 +1,9 @@
+Extraction IA page screenshot observations:
+- Two tabs: Fichiers and Lien
+- Drop zone for drag-and-drop with upload icon
+- Accepts PDF, DOCX, Images (max 15 MB)
+- Button: "Extraire et créer candidat(s)"
+- Right panel: "Résultats de l'extraction" with empty state
+- Shows supported formats: PDF, DOCX, PNG/JPG, Google Drive, Dropbox
+- Unicode encoding issue: \u00e9 showing as escaped chars in some places
+- Need to fix the unicode display issue

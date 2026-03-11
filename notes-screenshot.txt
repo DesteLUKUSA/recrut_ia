@@ -1,0 +1,8 @@
+Dashboard screenshot observations:
+- 17 total candidates, 11 valid, 2 prioritaire, 3 shortlist, 3 reserve, 9 rejected
+- Score moyen: 63, Taux validation: 65%
+- Pie chart shows status distribution correctly
+- Bar chart shows candidates by zone de santé
+- Sidebar navigation working: Tableau de bord, Candidats, Importer, Extraction IA, Doublons, Exports
+- User logged in: Pascal Manengu
+- Design looks clean with dark sidebar and light content area
